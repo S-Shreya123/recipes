@@ -1,0 +1,1 @@
+This project aims to deepen the understanding of HTML by displaying a bunch of recipes that you might like.
